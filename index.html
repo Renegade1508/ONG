@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Jigyasa 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── AUDIO ─────────────────────────────────────── -->
+  <!-- Replace src with your actual mp3 file path, e.g. "song.mp3" -->
+  <audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ── CANVAS (shared starfield) ─────────────────── -->
+  <canvas id="starCanvas"></canvas>
+
+  <!-- ══════════════════════════════════════════════
+       SLIDE 1 — LANDING
+  ══════════════════════════════════════════════════ -->
+  <section id="slide1" class="slide active">
+    <div class="slide-inner">
+      <div class="landing-title">
+        <span class="heart-glow">♥</span>
+        <h1 class="script-title">Hey Jigyasa</h1>
+        <p class="subtitle">Something beautiful is waiting for you…</p>
+      </div>
+      <button class="cta-btn" id="startBtn">
+        Begin&nbsp;<span>♥</span>
+      </button>
+      <p class="hint">Turn on sound for a better experience 🎵</p>
+    </div>
+    <!-- floating petals -->
+    <div class="petals" id="petals"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       SLIDE 2 — ROTATING HEART OF PHOTOS
+  ══════════════════════════════════════════════════ -->
+  <section id="slide2" class="slide">
+    <div class="slide-inner">
+      <p class="slide-label">Made with all my love ♥</p>
+      <div class="heart-scene" id="heartScene">
+        <!-- photos injected by JS -->
+      </div>
+      <button class="cta-btn small" id="toSlide3Btn">Next&nbsp;♥</button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       SLIDE 3 — TYPEWRITER + STAR NAME
+  ══════════════════════════════════════════════════ -->
+  <section id="slide3" class="slide">
+    <div class="slide-inner">
+      <!-- star-name canvas -->
+      <canvas id="nameCanvas"></canvas>
+
+      <div class="typewriter-box">
+        <p id="typewriterText" class="typewriter-text"></p>
+        <span class="cursor">|</span>
+      </div>
+
+      <!-- final love note (shown after typewriter ends) -->
+      <div class="final-note hidden" id="finalNote">
+        <p class="final-big">I love you, Jigyasa&nbsp;♥</p>
+        <p class="final-sub">Forever yours,<br><em>Vayun</em> 🌙</p>
+        <p class="final-tiny">Thank you for being you.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
